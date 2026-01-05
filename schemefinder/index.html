@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SchemeFinder Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="profile-section">
+        <h2>Enter Your Profile</h2>
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="age" placeholder="Age">
+        <input type="text" id="occupation" placeholder="Occupation">
+        <input type="number" id="income" placeholder="Income (₹)">
+        <input type="text" id="state" placeholder="State">
+        <button id="start-chat">Start Chat</button>
+    </div>
+
+    <div id="chat-section" style="display:none;">
+        <h2>SchemeFinder Chatbot</h2>
+        <div id="chat-window"></div>
+        <input type="text" id="user-input" placeholder="Type your question here...">
+        <button id="send-btn">Send</button>
+    </div>
+    <div id="dashboard" style="display:none;">
+    <h2>Dashboard</h2>
+
+    <h3>Applied Schemes</h3>
+    <ul id="appliedList"></ul>
+
+    <h3>Eligible but Not Applied</h3>
+    <ul id="notAppliedList"></ul>
+
+    <button onclick="backToChat()">Back to Chat</button>
+    <button onclick="showPage('chat-section')">Back to Chat</button>
+
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

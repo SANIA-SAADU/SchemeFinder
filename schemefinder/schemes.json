@@ -1,0 +1,43 @@
+[
+  {
+    "name": "PM Kisan",
+    "min_age": 18,
+    "occupation": "farmer",
+    "income_max": 250000,
+    "documents": ["Aadhaar Card", "Bank Account", "Land Ownership Certificate"],
+    "benefits": "₹6000 per year"
+  },
+  {
+    "name": "Old Age Pension",
+    "min_age": 60,
+    "occupation": "any",
+    "income_max": 200000,
+    "documents": ["Aadhaar Card", "Income Certificate"],
+    "benefits": "₹2000 per month"
+  },
+  {
+    "name": "Student Scholarship",
+    "min_age": 14,
+    "occupation": "student",
+    "income_max": 300000,
+    "documents": ["Aadhaar Card", "School ID", "Income Certificate"],
+    "benefits": "Tuition Fees / Stipend"
+  },
+  {
+    "name": "Free Ration Scheme",
+    "min_age": 0,
+    "occupation": "any",
+    "income_max": 150000,
+    "documents": ["Aadhaar Card", "Ration Card"],
+    "benefits": "Free grains and essentials"
+  },
+  {
+    "name": "Women SHG Loan",
+    "min_age": 18,
+    "occupation": "any",
+    "income_max": 200000,
+    "documents": ["Aadhaar Card", "Bank Account"],
+    "benefits": "Up to ₹50,000 loan"
+  }
+]
+
